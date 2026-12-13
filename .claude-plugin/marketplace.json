@@ -1,0 +1,7 @@
+{
+  "name": "learning-circus-studios",
+  "owner": { "name": "Learning Circus Studios" },
+  "plugins": [
+    { "name": "plugin-demand-radar", "source": "./", "description": "Scored BUILD / BEAT / SKIP list of Claude plugin ideas from public install, download and GitHub data." }
+  ]
+}

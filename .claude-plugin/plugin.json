@@ -1,0 +1,10 @@
+{
+  "name": "plugin-demand-radar",
+  "version": "0.1.1",
+  "description": "Find out which Claude plugins and MCP tools people actually install, spot what is rising, and get a scored BUILD / BEAT / SKIP list of plugin ideas worth building. Public data only.",
+  "author": { "name": "Learning Circus Studios", "url": "https://learningcircusstudios.com" },
+  "homepage": "https://learningcircusstudios.com",
+  "repository": "https://github.com/LearningCircusStudios/plugin-demand-radar",
+  "license": "MIT",
+  "keywords": ["plugins", "market research", "mcp", "install stats", "product ideas", "trends"]
+}
